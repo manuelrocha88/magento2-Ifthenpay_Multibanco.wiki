@@ -41,6 +41,10 @@ Install using File Upload
 
 3. Put the content of the ZIP file inside the folder **Multibanco** created at step 2
 
+4. After that go to your **Magento 2 Administration**, click **System** option and then **Web Setup Wizard** 
+
+5. On the new page click the **Component Manager** button and search for the component with name **ifthenpay/multibanco-magento** and **Enable* it at the action column
+
 Support
 =======
 
