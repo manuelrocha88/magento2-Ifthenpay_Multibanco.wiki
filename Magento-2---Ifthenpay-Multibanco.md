@@ -45,6 +45,8 @@ Install using File Upload
 
 5. On the new page click the **Component Manager** button and search for the component with name **ifthenpay/multibanco-magento** and **Enable* it at the action column
 
+6. Enable and configure Ifthenpay Multibanco in Magento Admin under **Stores/Configuration/Payment Methods/Ifthenpay Multibanco**
+
 Support
 =======
 
